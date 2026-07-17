@@ -2,7 +2,9 @@
 
 A dark theme for [Superset](https://superset.sh) based on GitHub Dark, with Claude Code orange accents and outlines.
 
-![Theme preview](claude_code_theme.png)
+| Default | Custom |
+| --- | --- |
+| ![Default theme](default_theme.png) | ![Custom theme](custom_theme.png) |
 
 ## Palette
 
